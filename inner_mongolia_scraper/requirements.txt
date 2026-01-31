@@ -1,0 +1,36 @@
+# Inner Mongolia Image Research Data Scraper
+# Python dependencies
+
+# Web framework for visualization
+streamlit>=1.28.0
+
+# HTTP requests and web scraping
+requests>=2.31.0
+httpx>=0.25.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Async support
+aiohttp>=3.9.0
+
+# Date handling
+python-dateutil>=2.8.0
+
+# Progress bars
+tqdm>=4.66.0
+
+# Export utilities
+openpyxl>=3.1.0  # For Excel export
+
+# Fake user agent for requests
+fake-useragent>=1.4.0
+
+# Rate limiting
+ratelimit>=2.2.1
+
+# Environment variables
+python-dotenv>=1.0.0
